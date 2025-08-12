@@ -1,13 +1,11 @@
 package dev.himanshu.java8.streams;
 
-import dev.himanshu.java8.functionalInterfaces.util.Employee;
-import dev.himanshu.java8.functionalInterfaces.util.EmployeeRepository;
+import dev.himanshu.java8.utils.Employee;
+import dev.himanshu.java8.utils.EmployeeRepository;
 import dev.himanshu.java8.streams.utils.Bar;
 import dev.himanshu.java8.streams.utils.Foo;
 
 import java.util.*;
-import java.util.function.Consumer;
-import java.util.function.Function;
 import java.util.function.Supplier;
 import java.util.stream.Collector;
 import java.util.stream.Collectors;
@@ -196,6 +194,51 @@ public class ProcessingStreams {
         /*
         * toList(), toSet(), toMap()
         * */
+        List<Employee> employees = collectionBuilder();
+
+//        groupingBy(employees);
+
+        minMaxReduction(employees);
+
+        /*
+        *  Average age of all employees
+        * */
+
+//        averaging(employees);
+
+        /*
+        * IntSummaryStatistics, LongSummaryStatistics, DoubleSummaryStatistics
+        * */
+
+//        summaryStatistics(employees);
+
+
+//        joining(employees);
+
+
+        /*
+        * Now that we know some of the most powerful built-in collectors,let’s try to build our own special collector.
+        * We want to transform all employees of the stream into a single string consisting of all names in upper
+        * letters separated by the | pipe character. In order to achieve this we create a new collector via
+        * Collector.of(). We have to pass the four ingredients of a collector: a supplier, an accumulator,
+        * a combiner and a finisher.
+        * */
+
+
+//        customCollector(employees);
+
+
+        /*
+        * flatMap()
+        * */
+
+//        flatMap();
+
+
+//        partitionBy();
+    }
+
+    private static List<Employee> collectionBuilder() {
         List<Employee> employees = EmployeeRepository.getAllEmployees();
 
         List<Employee> filteredEmployee = employees
@@ -203,7 +246,9 @@ public class ProcessingStreams {
                 .filter(e -> e.getName().startsWith("A"))
                 .collect(Collectors.toList());
 
+
         // As you can see it’s very simple to construct a list from the elements of a stream. Need a set instead of list - just use Collectors.toSet().
+
 
         Set<Employee> uniqueFilteredEmployee = employees
                 .stream()
@@ -218,33 +263,65 @@ public class ProcessingStreams {
                         Employee::getName,
                         (e1,e2)->e1+" ; " +e2
                 ));
-        System.out.println(mapOfEmployees);
+//        System.out.println(mapOfEmployees);
+        return employees;
+    }
 
-        /*
-        *  Group by all employees by age
-        * */
-
-        Map<Integer, List<Employee>> employeeGroupedByAge = employees
-                .stream()
-                .collect(Collectors.groupingBy(Employee::getAge));
-
-        employeeGroupedByAge.forEach((age, e) -> System.out.format("age %s: %s\n", age, e));
-
-
-        /*
-        *  Average age of all employees
-        * */
-
+    private static void averaging(List<Employee> employees) {
         Double avgAge = employees
                 .stream()
                 .collect(Collectors.averagingInt(Employee::getAge));
 
         System.out.println(avgAge);
+    }
 
-        /*
-        * IntSummaryStatistics, LongSummaryStatistics, DoubleSummaryStatistics
-        * */
 
+    /*
+    *  groupingBy(Function<? super T, ? extends K> classifier)
+    *  groupingBy(Function<? super T, ? extends K> classifier, Collector<? super T, A, D> downstream
+    *  groupingBy(Function<? super T, ? extends K> classifier, Supplier<Map<K,V>> mapFactory, Collector<? super T, A, D> downstream)
+    * */
+    private static void groupingBy(List<Employee> employees) {
+
+        // Example:1 Variant-1
+        Map<Integer, List<Employee>> employeeGroupedByAge = employees
+                .stream()
+                .collect(Collectors.groupingBy(Employee::getAge));
+
+//        employeeGroupedByAge.forEach((age, e) -> System.out.format("age %s: %s\n", age, e));
+
+        //Example:2 Variant-1
+        List<String> names = List.of("Captain", "Alice", "Bob", "Alex", "Brian", "Amanda");
+
+        Map<Character, List<String>> grouped = names.stream()
+                .collect(Collectors.groupingBy(name -> name.charAt(0)));
+
+        System.out.println(grouped);
+        // Output: {A=[Alice, Alex, Amanda], B=[Bob, Brian]}
+
+        // Example:3 Variant-2
+        Map<Integer, Long> employeeGroupedByAge1 = employees
+                .stream()
+                .collect(Collectors.groupingBy(Employee::getAge,Collectors.counting()));
+
+//        employeeGroupedByAge1.forEach((age, e) -> System.out.format("age %s: %s\n", age, e));
+
+        // Example:4 Variant-2
+        Map<Integer, List<String>> employeeGroupedByAge3 = employees
+                .stream()
+                .collect(Collectors.groupingBy(Employee::getAge, Collectors.mapping(Employee::getName, Collectors.toList())));
+
+        employeeGroupedByAge3.forEach((age, e) -> System.out.format("age %s: %s\n", age, e));
+
+        // Example:3 Variant-3
+        Map<Integer, Long> employeeGroupedByAge2 = employees
+                .stream()
+                .collect(Collectors.groupingBy(Employee::getAge,TreeMap::new,Collectors.counting()));
+
+//        employeeGroupedByAge2.forEach((age, e) -> System.out.format("age %s: %s\n", age, e));
+    }
+
+    private static void summaryStatistics(List<Employee> employees) {
         IntSummaryStatistics summaryByAge = employees
                 .stream()
                 .collect(Collectors.summarizingInt(Employee::getAge));
@@ -256,30 +333,27 @@ public class ProcessingStreams {
                 .collect(Collectors.summarizingDouble(Employee::getSalary));
 
         System.out.println(summaryBySalary);
+    }
 
 
-        /*
-        * joining()
-        * */
-
+    /*
+    *  joining()
+    *  joining(CharSequence delimiter)
+    *  joining(CharSequence delimiter, CharSequence prefix, CharSequence suffix)
+    * */
+    private static void joining(List<Employee> employees) {
         String resultAfterJoining = employees
                 .stream()
                 .filter(e -> e.getSalary() > 100000)
                 .map(Employee::getName)
+//              .collect(Collectors.joining());
+//                .collect(Collectors.joining(","));
                 .collect(Collectors.joining(" , ", "In India ", " are eligible for this position"));
 
         System.out.println(resultAfterJoining);
+    }
 
-
-        /*
-        * Now that we know some of the most powerful built-in collectors,let’s try to build our own special collector.
-        * We want to transform all employees of the stream into a single string consisting of all names in upper
-        * letters separated by the | pipe character. In order to achieve this we create a new collector via
-        * Collector.of(). We have to pass the four ingredients of a collector: a supplier, an accumulator,
-        * a combiner and a finisher.
-        * */
-
-
+    private static void customCollector(List<Employee> employees) {
         Collector<Employee, StringJoiner, String> stringJoinerCollector = Collector.of(
                 () -> new StringJoiner(" | "),
                 (j, e) -> j.add(e.getName().toUpperCase()),
@@ -291,12 +365,9 @@ public class ProcessingStreams {
                 .stream()
                 .collect(stringJoinerCollector);
         System.out.println(stringAfterJoin);
+    }
 
-
-        /*
-        * flatMap()
-        * */
-
+    private static void flatMap() {
         List<Foo> foos = new ArrayList<>();
 
         // create foos
@@ -323,5 +394,59 @@ public class ProcessingStreams {
                         .forEach(f.getBars()::add))
                 .flatMap(f -> f.getBars().stream())
                 .forEach(System.out::println);
+    }
+
+
+    /*
+     *  partitioningBy(Predicate<? super T> predicate)
+     *  partitioningBy(Predicate<? super T> predicate, Collector<? super T, A, D> downstream)
+     * */
+    private static void partitionBy() {
+        List<Integer> numbers = List.of(1, 4, 5, 8, 9, 12, 15);
+
+        Map<Boolean, List<Integer>> partitioned = numbers.stream()
+                .collect(Collectors.partitioningBy(n -> n % 2 == 0));
+
+        System.out.println(partitioned);
+        // Output: {false=[1, 5, 9, 15], true=[4, 8, 12]}
+
+
+        Map<Boolean, Long> countByEvenness = numbers.stream()
+                .collect(Collectors.partitioningBy(
+                        n -> n % 2 == 0,
+                        Collectors.counting()
+                ));
+
+        System.out.println(countByEvenness);
+        // Output: {false=4, true=3}
+
+
+        List<String> names = List.of("Anna", "Bob", "Alice", "Ben", "Anita");
+
+        Map<Boolean, Set<String>> partitionedNames = names.stream()
+                .collect(Collectors.partitioningBy(
+                        name -> name.startsWith("A"),
+                        Collectors.toSet()
+                ));
+
+        System.out.println(partitionedNames);
+        // Output: {false=[Ben, Bob], true=[Anna, Alice, Anita]}
+    }
+
+    private static void minMaxReduction(List<Employee> employees){
+
+        Optional<Employee> minSalary = employees.stream().collect(Collectors.minBy(Comparator.comparingInt(Employee::getAge)));
+
+        // Question is why to use minBy or maxBy if we can achieve this my directly calling min or max on stream directly. like below:
+        Optional<Employee> min = employees.stream().min(Comparator.comparingInt(Employee::getAge));
+        System.out.println(min.orElse(null));
+
+        // Answer is we don't use minBy or MaxBy with these simple cases. It handles complex cases like below:
+
+        // Find the youngest employee in each department
+
+        Map<String, Optional<Employee>> youngestByDept = employees.stream().collect(Collectors.groupingBy(Employee::getDepartment, Collectors.minBy(Comparator.comparingInt(Employee::getAge))));
+        youngestByDept.forEach((key, value)-> System.out.println(key+": "+value.orElse(null)));
+
     }
 }

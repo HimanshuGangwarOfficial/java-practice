@@ -1,4 +1,37 @@
 package dev.himanshu.designpatterns.behavioral.iterator;
 
+import java.util.ArrayList;
+
 public class PatternAggregateImplTest {
+
+    public static void main(String[] args) {
+        DesignPattern pattern1 = new DesignPattern("Creational", "Factory Method");
+        DesignPattern pattern2 = new DesignPattern("Creational", "Abstract Factory");
+        DesignPattern pattern3 = new DesignPattern("Structural", "Adapter");
+        DesignPattern pattern4 = new DesignPattern("Structural", "Bridge");
+        DesignPattern pattern5 = new DesignPattern("Behavioral", "Chain of Responsibility");
+        DesignPattern pattern6 = new DesignPattern("Behavioral", "Iterator");
+
+        PatternAggregate patternAggregate = new PatternAggregateImpl(new ArrayList<>());
+        patternAggregate.addPattern(pattern1);
+        patternAggregate.addPattern(pattern2);
+        patternAggregate.addPattern(pattern3);
+        patternAggregate.addPattern(pattern4);
+        patternAggregate.addPattern(pattern5);
+        patternAggregate.addPattern(pattern6);
+        System.out.println("-----Pattern list-----");
+        printPatterns(patternAggregate);
+        patternAggregate.removePattern(pattern1);
+        patternAggregate.removePattern(pattern2);
+        System.out.println("-----Pattern list after removal operation-----");
+        printPatterns(patternAggregate);
+    }
+    public static void printPatterns(PatternAggregate patternAggregate){
+        PatternIterator patternIterator= patternAggregate.getPatternIterator();
+        while(patternIterator.hasNext()){
+            DesignPattern designPattern=patternIterator.next();
+            System.out.println(designPattern.patternType() + " : " + designPattern.patternName());
+        }
+    }
+
 }

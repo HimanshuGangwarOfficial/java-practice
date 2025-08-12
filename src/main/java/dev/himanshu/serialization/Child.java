@@ -1,4 +1,6 @@
 package dev.himanshu.serialization;
 
-public class Child {
+public class Child extends Parent{
+
+
 }

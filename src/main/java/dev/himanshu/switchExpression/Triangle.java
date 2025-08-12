@@ -1,4 +1,4 @@
 package dev.himanshu.switchExpression;
 
-public class Triangle {
+record Triangle(double base, double height) implements Shape {
 }

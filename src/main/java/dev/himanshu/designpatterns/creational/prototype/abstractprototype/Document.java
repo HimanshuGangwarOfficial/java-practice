@@ -1,4 +1,7 @@
 package dev.himanshu.designpatterns.creational.prototype.abstractprototype;
 
-public class Document {
+public interface Document extends Cloneable{
+
+    Document clone();
+    void print();
 }

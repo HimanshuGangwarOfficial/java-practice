@@ -1,4 +1,10 @@
 package dev.himanshu.designpatterns.creational.abstractfactory.concreteproduct;
 
-public class BasicPushNotification {
+import dev.himanshu.designpatterns.creational.abstractfactory.abstractproduct.PushNotification;
+
+public class BasicPushNotification implements PushNotification {
+    @Override
+    public void sendPush() {
+        System.out.println("Sending Basic Push Notification");
+    }
 }

@@ -1,6 +1,6 @@
-package dev.himanshu.cloning;
+package dev.himanshu.cloning.deepCloning.ObjectMapper;
 
-public class Student implements Cloneable{
+public class Student {
 
     private String name;
     private int age;
@@ -48,19 +48,4 @@ public class Student implements Cloneable{
                 '}';
     }
 
-//    public static Student getInstance(){
-//
-//    }
-
-    @Override
-    public Student clone() {
-        try {
-            Student clone = (Student) super.clone();
-            clone.setAddress(clone.getAddress().clone());
-            // TODO: copy mutable state here, so the clone can't change the internals of the original
-            return clone;
-        } catch (CloneNotSupportedException e) {
-            throw new AssertionError();
-        }
-    }
 }

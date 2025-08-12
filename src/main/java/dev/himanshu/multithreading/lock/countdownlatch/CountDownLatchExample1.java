@@ -1,6 +1,6 @@
-package dev.himanshu.multithreading.lock;
+package dev.himanshu.multithreading.lock.countdownlatch;
 
-public class CountDownLatchExample {
+public class CountDownLatchExample1 {
 
     public static void main(String[] args) throws InterruptedException {
 

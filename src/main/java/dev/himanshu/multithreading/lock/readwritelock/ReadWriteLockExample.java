@@ -1,4 +1,6 @@
-package dev.himanshu.multithreading.lock;
+package dev.himanshu.multithreading.lock.readwritelock;
+
+import dev.himanshu.multithreading.lock.readwritelock.Menu;
 
 public class ReadWriteLockExample {
 

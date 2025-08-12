@@ -1,4 +1,4 @@
-package dev.himanshu.cloning.deepCloning.ObjectMapper;
+package dev.himanshu.cloning.deepCloning.CloneMethod;
 
 public class Address implements Cloneable{
 
@@ -40,9 +40,7 @@ public class Address implements Cloneable{
     @Override
     public Address clone() {
         try {
-            Address clone = (Address) super.clone();
-            // TODO: copy mutable state here, so the clone can't change the internals of the original
-            return clone;
+            return (Address) super.clone();
         } catch (CloneNotSupportedException e) {
             throw new AssertionError();
         }

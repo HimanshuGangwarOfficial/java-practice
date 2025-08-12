@@ -1,4 +1,5 @@
 package dev.himanshu.designpatterns.behavioral.iterator;
 
-public class DesignPattern {
+public record DesignPattern(String patternType, String patternName) {
+
 }

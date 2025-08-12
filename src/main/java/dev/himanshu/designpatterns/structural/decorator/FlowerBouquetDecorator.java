@@ -1,4 +1,6 @@
 package dev.himanshu.designpatterns.structural.decorator;
 
-public class FlowerBouquetDecorator {
+public abstract class FlowerBouquetDecorator extends FlowerBouquet {
+
+    public abstract String getDescription();
 }

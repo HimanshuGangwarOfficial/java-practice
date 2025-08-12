@@ -1,4 +1,7 @@
 package dev.himanshu.designpatterns.SOLID.I.solution;
 
-public class Locan {
+
+public interface Loan extends Payment {
+    void initiateLoanSettlement();
+    void initiateRePayment();
 }

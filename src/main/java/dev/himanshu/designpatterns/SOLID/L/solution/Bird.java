@@ -1,4 +1,4 @@
-package dev.himanshu.designpatterns.SOLID.L.soultion;
+package dev.himanshu.designpatterns.SOLID.L.solution;
 
 public class Bird {
     public void eat() {

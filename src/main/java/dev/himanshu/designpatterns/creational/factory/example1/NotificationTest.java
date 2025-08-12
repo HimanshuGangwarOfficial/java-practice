@@ -1,4 +1,4 @@
-package dev.himanshu.designpatterns.creational.factory;
+package dev.himanshu.designpatterns.creational.factory.example1;
 
 public class NotificationTest {
     public static void main(String[] args) {

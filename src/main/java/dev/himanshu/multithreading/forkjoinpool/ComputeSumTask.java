@@ -2,12 +2,12 @@ package dev.himanshu.multithreading.forkjoinpool;
 
 import java.util.concurrent.RecursiveTask;
 
-public class ConputeSumTask extends RecursiveTask<Integer> {
+public class ComputeSumTask extends RecursiveTask<Integer> {
 
     int start;
     int end;
 
-    public ConputeSumTask(int start, int end){
+    public ComputeSumTask(int start, int end){
         this.start = start;
         this.end = end;
     }
@@ -23,8 +23,16 @@ public class ConputeSumTask extends RecursiveTask<Integer> {
             return totalSum;
         } else{
             int mid = (start + end)/2;
-            
+            ComputeSumTask leftTask = new ComputeSumTask(start, mid);
+            ComputeSumTask rightTask = new ComputeSumTask(mid+1, end);
+
+            leftTask.fork();
+            rightTask.fork();
+
+            int leftResult = leftTask.join();
+            int rightResult = leftTask.join();
+
+            return leftResult+rightResult;
         }
-        return 0;
     }
 }

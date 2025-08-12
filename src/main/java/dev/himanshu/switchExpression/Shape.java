@@ -1,4 +1,4 @@
 package dev.himanshu.switchExpression;
 
-public class Shape {
+sealed interface Shape permits Circle, Rectangle, Triangle {
 }

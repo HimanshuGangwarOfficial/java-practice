@@ -1,4 +1,4 @@
 package dev.himanshu.switchExpression;
 
-public class Rectangle {
+record Rectangle(double width, double height) implements Shape {
 }

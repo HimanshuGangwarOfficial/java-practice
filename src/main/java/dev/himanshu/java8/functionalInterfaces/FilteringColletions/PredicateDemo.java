@@ -1,7 +1,7 @@
 package dev.himanshu.java8.functionalInterfaces.FilteringColletions;
 
-import dev.himanshu.java8.functionalInterfaces.util.Employee;
-import dev.himanshu.java8.functionalInterfaces.util.EmployeeRepository;
+import dev.himanshu.java8.utils.Employee;
+import dev.himanshu.java8.utils.EmployeeRepository;
 
 import java.util.List;
 import java.util.function.Predicate;

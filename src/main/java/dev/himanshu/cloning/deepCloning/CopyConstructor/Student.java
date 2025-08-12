@@ -1,4 +1,4 @@
-package dev.himanshu.cloning.deepCloning.FactoryMethod;
+package dev.himanshu.cloning.deepCloning.CopyConstructor;
 
 public class Student {
 
@@ -55,10 +55,6 @@ public class Student {
                 ", age=" + age +
                 ", address=" + address +
                 '}';
-    }
-
-    public static Student getDeepCopy(Student student){
-        return new Student(student);
     }
 
 }

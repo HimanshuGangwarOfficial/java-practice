@@ -1,4 +1,4 @@
-package dev.himanshu.java8.streams.comparator;
+package dev.himanshu.java8.functionalInterfaces.comparator;
 
 import dev.himanshu.java8.utils.Employee;
 import dev.himanshu.java8.utils.EmployeeRepository;

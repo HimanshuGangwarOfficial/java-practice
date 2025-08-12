@@ -1,4 +1,32 @@
+Reference:
+* https://javaconceptoftheday.com/how-hashmap-works-internally-in-java/
+
 ## HashMap Internal Working
+HashMap (from Java 8 onward) uses:
+* An array of buckets: Node<K,V>[] table
+* Each bucket is a linked list of entries (or a red-black tree if too many collisions occur)
+
+```java
+public interface Map<K, V> {
+    interface Entry<K, V> {
+        K getKey();
+        V getValue();
+        V setValue(V value);
+        boolean equals(Object o);
+        int hashCode();
+    }
+}
+```
+```java
+static class Node<K,V> implements Map.Entry<K,V> {
+    final int hash;
+    final K key;
+    V value;
+    Node<K, V> next;
+    // Implements getKey(), getValue(), setValue(), etc.
+}
+```
+
 ## put(key, value)
 ### 1. Hash Calculation
 ````java
@@ -65,6 +93,17 @@ At the computed index:
 | **Iterator Type**                      | Uses **fail-fast** iterator (throws `ConcurrentModificationException`) | Uses **enumeration**, not fail-fast                       |
 | **Legacy Status**                      | Part of the Java Collections Framework                                 | Legacy class, not recommended for new code                |
 | **Usage in Multithreaded Environment** | Use with external synchronization or use `ConcurrentHashMap`           | Can be used directly in multithreaded code (but outdated) |
+
+## Internal Data Structure
+
+* ✅ HashMap uses a hash table data structure internally.
+* ❌ HashMap is not backed by the Java class Hashtable.
+
+| Term                              | Meaning                                                                                          |
+| --------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **`Hashtable` (Java class)**      | A legacy Java class (`java.util.Hashtable`) with synchronized methods — separate from `HashMap`. |
+| **"hash table" (data structure)** | A general computer science concept: an array + hashing function for storing key-value pairs.     |
+
 
 
 ## What Happens If You Use a Custom Object as a HashMap Key Without Overriding equals() and hashCode()?

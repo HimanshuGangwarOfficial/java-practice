@@ -1,6 +1,6 @@
 package dev.himanshu.cloning.deepCloning.ObjectMapper;
 
-public class CloningTest {
+public class ObjectMapperCloningTest {
 
     public static void main(String[] args) {
         Address address = new Address("Bareilly", "Uttar Pradesh");

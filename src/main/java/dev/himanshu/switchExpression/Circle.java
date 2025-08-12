@@ -1,4 +1,4 @@
 package dev.himanshu.switchExpression;
 
-public class Circle {
+record Circle(double radius) implements Shape {
 }

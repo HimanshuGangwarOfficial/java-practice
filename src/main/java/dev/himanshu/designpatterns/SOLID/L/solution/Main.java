@@ -1,4 +1,4 @@
-package dev.himanshu.designpatterns.SOLID.L.soultion;
+package dev.himanshu.designpatterns.SOLID.L.solution;
 
 import java.util.ArrayList;
 import java.util.List;

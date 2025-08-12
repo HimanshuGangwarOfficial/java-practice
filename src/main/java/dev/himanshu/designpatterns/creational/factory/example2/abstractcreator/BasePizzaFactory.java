@@ -1,4 +1,8 @@
 package dev.himanshu.designpatterns.creational.factory.example2.abstractcreator;
 
-public class BasePizzaFactory {
+import dev.himanshu.designpatterns.creational.factory.example2.abstractproduct.Pizza;
+
+public abstract class BasePizzaFactory {
+
+    public abstract Pizza createPizza(String type);
 }

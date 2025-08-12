@@ -1,13 +1,13 @@
-package dev.himanshu.java8.functionalInterfaces.MappingChaining;
+package dev.himanshu.java8.functionalInterfaces.Function;
 
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.Function;
 
-public class FunctionDemo {
+public class MappingChaining {
 
     public static void main(String[] args) {
-        FunctionDemo functionDemo = new FunctionDemo();
+        MappingChaining functionDemo = new MappingChaining();
         List<String> strings = Arrays.asList("   Alice   ", "Bob", "  Charlie   ", "", null, " David ");
         List<Integer> result = functionDemo.process(strings);
         result.forEach(System.out::println);

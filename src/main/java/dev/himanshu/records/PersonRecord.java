@@ -1,4 +1,7 @@
 package dev.himanshu.records;
 
-public record PersonRecord() {
+import java.util.Objects;
+
+public record PersonRecord(String name, String address) {
+
 }

@@ -1,8 +1,8 @@
-package dev.himanshu.java8.functionalInterfaces.ArithmaticOperations;
+package dev.himanshu.java8.functionalInterfaces.BinaryOperator;
 
 import java.util.function.BinaryOperator;
 
-public class BinaryOperatorDemo {
+public class ArithmaticOperations {
 
     public static void main(String[] args) {
 

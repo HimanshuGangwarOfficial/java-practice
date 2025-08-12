@@ -1,7 +1,7 @@
 package dev.himanshu.java8.functionalInterfaces.ProcessingData;
 
-import dev.himanshu.java8.functionalInterfaces.util.Product;
-import dev.himanshu.java8.functionalInterfaces.util.ProductRepository;
+import dev.himanshu.java8.utils.Product;
+import dev.himanshu.java8.utils.ProductRepository;
 
 import java.util.List;
 import java.util.function.Consumer;

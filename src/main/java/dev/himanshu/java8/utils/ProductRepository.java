@@ -1,4 +1,4 @@
-package dev.himanshu.java8.functionalInterfaces.util;
+package dev.himanshu.java8.utils;
 
 import java.util.ArrayList;
 import java.util.List;

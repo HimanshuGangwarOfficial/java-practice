@@ -1,4 +1,9 @@
 package dev.himanshu.serialization;
 
-public class Parent {
+import java.io.Serializable;
+
+public class Parent implements Serializable {
+
+
+
 }

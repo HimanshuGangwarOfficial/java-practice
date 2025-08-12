@@ -1,4 +1,4 @@
-package dev.himanshu.comparableVsComparator.comparable;
+package dev.himanshu.comparableVsComparator;
 
 public class Player implements Comparable<Player> {
     private int ranking;

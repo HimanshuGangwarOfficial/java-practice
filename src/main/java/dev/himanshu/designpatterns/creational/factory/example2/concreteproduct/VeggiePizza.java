@@ -1,4 +1,11 @@
 package dev.himanshu.designpatterns.creational.factory.example2.concreteproduct;
 
-public class VeggiePizza {
+import dev.himanshu.designpatterns.creational.factory.example2.abstractproduct.Pizza;
+
+public class VeggiePizza extends Pizza {
+
+    @Override
+    public void addIngredients() {
+        System.out.println("Preparing ingredients for veggie pizza.");
+    }
 }

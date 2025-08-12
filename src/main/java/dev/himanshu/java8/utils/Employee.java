@@ -1,15 +1,18 @@
-package dev.himanshu.java8.functionalInterfaces.util;
+package dev.himanshu.java8.utils;
 
 public class Employee {
 
     private String name;
     private int age;
     private long salary;
+    private String department;
 
-    public Employee(String name, int age, long salary) {
+
+    public Employee(String name, int age, long salary, String department) {
         this.name = name;
         this.age = age;
         this.salary = salary;
+        this.department = department;
     }
 
     public String getName() {
@@ -36,12 +39,21 @@ public class Employee {
         this.salary = salary;
     }
 
+    public String getDepartment() {
+        return department;
+    }
+
+    public void setDepartment(String department) {
+        this.department = department;
+    }
+
     @Override
     public String toString() {
         return "Employee{" +
                 "name='" + name + '\'' +
                 ", age=" + age +
                 ", salary=" + salary +
+                ", department='" + department + '\'' +
                 '}';
     }
 }

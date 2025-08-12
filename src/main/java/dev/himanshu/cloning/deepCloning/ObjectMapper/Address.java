@@ -1,6 +1,6 @@
-package dev.himanshu.cloning;
+package dev.himanshu.cloning.deepCloning.ObjectMapper;
 
-public class Address implements Cloneable{
+public class Address{
 
     private String city;
     private String state;
@@ -37,14 +37,5 @@ public class Address implements Cloneable{
                 '}';
     }
 
-    @Override
-    public Address clone() {
-        try {
-            Address clone = (Address) super.clone();
-            // TODO: copy mutable state here, so the clone can't change the internals of the original
-            return clone;
-        } catch (CloneNotSupportedException e) {
-            throw new AssertionError();
-        }
-    }
+
 }

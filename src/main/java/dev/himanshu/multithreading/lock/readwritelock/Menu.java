@@ -1,4 +1,4 @@
-package dev.himanshu.multithreading.lock;
+package dev.himanshu.multithreading.lock.readwritelock;
 
 import java.util.Arrays;
 import java.util.concurrent.locks.ReadWriteLock;

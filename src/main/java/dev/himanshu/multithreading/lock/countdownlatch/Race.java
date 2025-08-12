@@ -1,4 +1,4 @@
-package dev.himanshu.multithreading.lock;
+package dev.himanshu.multithreading.lock.countdownlatch;
 
 import java.util.concurrent.CountDownLatch;
 
@@ -7,7 +7,7 @@ public class Race {
     private final CountDownLatch startSignal;
 
     public Race(int numberOfRunners) {
-        startSignal = new CountDownLatch(5); // Initialize the latch with count 1
+        startSignal = new CountDownLatch(1); // Initialize the latch with count 1
     }
 
     public void startRace() throws InterruptedException {

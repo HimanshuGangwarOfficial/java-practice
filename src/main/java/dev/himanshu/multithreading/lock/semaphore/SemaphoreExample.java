@@ -1,4 +1,4 @@
-package dev.himanshu.multithreading.lock;
+package dev.himanshu.multithreading.lock.semaphore;
 
 public class SemaphoreExample {
 
@@ -10,7 +10,7 @@ public class SemaphoreExample {
             Thread car = new Thread(()->{
                 parkingLot.enter("Car"+ finalI);
             });
-//            Thread.sleep(1000);
+            Thread.sleep(1000);
             car.start();
         }
 

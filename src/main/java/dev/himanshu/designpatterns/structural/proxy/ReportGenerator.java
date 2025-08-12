@@ -1,4 +1,8 @@
 package dev.himanshu.designpatterns.structural.proxy;
 
-public class ReportGenerator {
+public interface ReportGenerator {
+
+    void displayReportTemplate(String reportFormat,int reportEntries);
+    void generateComplexReport(String reportFormat,int reportEntries);
+    void generateSensitiveReport();
 }

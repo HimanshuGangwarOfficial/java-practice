@@ -1,7 +1,5 @@
 package dev.himanshu.java8.Optional;
 
-import javax.swing.text.html.Option;
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Stream;

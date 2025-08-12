@@ -1,4 +1,4 @@
-package dev.himanshu.multithreading.lock;
+package dev.himanshu.multithreading.lock.semaphore;
 
 import java.util.concurrent.Semaphore;
 

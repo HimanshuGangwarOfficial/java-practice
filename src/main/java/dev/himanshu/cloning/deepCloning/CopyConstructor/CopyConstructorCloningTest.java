@@ -1,14 +1,12 @@
-package dev.himanshu.cloning.deepCloning.FactoryMethod;
+package dev.himanshu.cloning.deepCloning.CopyConstructor;
 
-import dev.himanshu.cloning.deepCloning.ObjectMapper.ObjectMapperCloning;
-
-public class FactoryMethodCloningTest {
+public class CopyConstructorCloningTest {
 
     public static void main(String[] args) {
         Address address = new Address("Bareilly", "Uttar Pradesh");
         Student student = new Student("Himanshu", 27, address);
 
-        Student student1 = Student.getDeepCopy(student);
+        Student student1 = new Student(student);
 
         student1.getAddress().setCity("Gurgaon");
         student1.getAddress().setState("Haryana");
