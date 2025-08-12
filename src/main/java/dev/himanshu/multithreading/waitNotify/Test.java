@@ -1,0 +1,4 @@
+package dev.himanshu.multithreading.waitNotify;
+
+public class Test {
+}

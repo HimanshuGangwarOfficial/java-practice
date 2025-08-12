@@ -1,0 +1,276 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="28.0.7">
+  <diagram id="2aDVUbLykobWfTy_0yYr" name="Page-1">
+    <mxGraphModel dx="1213" dy="623" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="1390" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sJO241k8Jj0kGM5grIL3-8" value="Iterable&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="10" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-9" value="Collections&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="80" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-10" value="AbstractCollection&lt;div&gt;&amp;lt;Abstract&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="170" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-11" value="AbstractQueue&lt;div&gt;&amp;lt;Abstract&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="270" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-12" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="435" y="250" as="sourcePoint" />
+            <mxPoint x="435" y="210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="435" y="270" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-13" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1">
+          <mxGeometry x="-0.19" y="5" width="160" relative="1" as="geometry">
+            <mxPoint x="435" y="170" as="sourcePoint" />
+            <mxPoint x="435" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="434.5" y="170" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-14" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="435" y="80" as="sourcePoint" />
+            <mxPoint x="435" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-15" value="Queue&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="270" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-17" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-11" target="sJO241k8Jj0kGM5grIL3-15">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480.5" y="260" as="sourcePoint" />
+            <mxPoint x="480" y="220" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-19" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="sJO241k8Jj0kGM5grIL3-9">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="580.5" y="210" as="sourcePoint" />
+            <mxPoint x="580.5" y="160" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="640" y="270" />
+              <mxPoint x="580" y="210" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-21" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.567;exitY=-0.067;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-20">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="580" y="360" as="sourcePoint" />
+            <mxPoint x="635" y="310" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="580" y="390" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-23" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-20">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="575" y="460" as="sourcePoint" />
+            <mxPoint x="574.5" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-24" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.331;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-25" target="sJO241k8Jj0kGM5grIL3-11">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="617.5505829377801" y="461.0332423236739" as="sourcePoint" />
+            <mxPoint x="490" y="340" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="470" y="380" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-25" value="ArrayBlockingQueue&lt;div&gt;LinkedBlockingQueue&lt;/div&gt;&lt;div&gt;PriorityBlockingQueue&lt;/div&gt;&lt;div&gt;DelayQueue&lt;/div&gt;&lt;div&gt;SynchronouseQueue&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="580" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-26" value="Deque&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="400" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-27" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.767;entryY=0.883;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.364;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-26" target="sJO241k8Jj0kGM5grIL3-15">
+          <mxGeometry x="-0.3498" y="2" width="160" relative="1" as="geometry">
+            <mxPoint x="740" y="305" as="sourcePoint" />
+            <mxPoint x="915" y="300" as="targetPoint" />
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-28" value="SequencedCollection&lt;div&gt;&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="160" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-29" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="sJO241k8Jj0kGM5grIL3-9">
+          <mxGeometry x="-0.19" y="5" width="160" relative="1" as="geometry">
+            <mxPoint x="690" y="160" as="sourcePoint" />
+            <mxPoint x="610.5" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="690" y="160" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-33" value="ArrayDeque" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="620" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-34" value="LinkedList" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="620" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-36" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-33" target="sJO241k8Jj0kGM5grIL3-26">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="680.5" y="470" as="sourcePoint" />
+            <mxPoint x="680" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-37" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-34" target="sJO241k8Jj0kGM5grIL3-26">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="820.5" y="460" as="sourcePoint" />
+            <mxPoint x="820" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-38" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.233;exitY=0.067;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-33">
+          <mxGeometry x="0.4163" width="160" relative="1" as="geometry">
+            <mxPoint x="430" y="420" as="sourcePoint" />
+            <mxPoint x="400" y="304" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="410" y="400" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-39" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-34">
+          <mxGeometry x="0.7299" y="-2" width="160" relative="1" as="geometry">
+            <mxPoint x="731.6091270347399" y="465.85786437626894" as="sourcePoint" />
+            <mxPoint x="420" y="310" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="430" y="370" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-40" value="PriorityQueue" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="440" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-42" value="TransferQueue&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="550" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-43" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.918;exitY=0.133;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.027;entryY=0.717;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-42" target="sJO241k8Jj0kGM5grIL3-20">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="350" y="475.5" as="sourcePoint" />
+            <mxPoint x="547.1293690787211" y="400.0036458847451" as="targetPoint" />
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-44" value="LinkedTransferQueue" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="620" width="130" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-45" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.664;exitY=-0.015;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.021;entryY=0.683;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-44" target="sJO241k8Jj0kGM5grIL3-42">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="137.3299999999999" y="569.33" as="sourcePoint" />
+            <mxPoint x="219.99999999999997" y="519.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-46" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.372;exitY=0.126;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-44" target="sJO241k8Jj0kGM5grIL3-11">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="420" y="705.4963541152549" as="sourcePoint" />
+            <mxPoint x="617.1293690787211" y="630" as="targetPoint" />
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-47" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-40" target="sJO241k8Jj0kGM5grIL3-11">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="200" y="409.9963541152549" as="sourcePoint" />
+            <mxPoint x="397.1293690787211" y="334.5" as="targetPoint" />
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-48" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.679;exitY=-0.05;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-26" target="sJO241k8Jj0kGM5grIL3-28">
+          <mxGeometry x="0.4297" y="3" width="160" relative="1" as="geometry">
+            <mxPoint x="846.5" y="336" as="sourcePoint" />
+            <mxPoint x="740" y="240" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="730" y="400" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-49" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-25" target="sJO241k8Jj0kGM5grIL3-20">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="518" y="580" as="sourcePoint" />
+            <mxPoint x="574.5" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-20" value="BlockingQueue&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="390" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-50" value="ConcurrentLinkedQueue" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="400" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-51" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.997;entryY=0.767;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.569;exitY=0.033;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-50" target="sJO241k8Jj0kGM5grIL3-15">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="923" y="660" as="sourcePoint" />
+            <mxPoint x="870" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-52" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.24;exitY=0.2;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-50" target="sJO241k8Jj0kGM5grIL3-11">
+          <mxGeometry x="-0.5885" y="-4" width="160" relative="1" as="geometry">
+            <mxPoint x="801" y="495" as="sourcePoint" />
+            <mxPoint x="760" y="400" as="targetPoint" />
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-53" value="ConcurrentLinkedDeque" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="620" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-54" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-53" target="sJO241k8Jj0kGM5grIL3-26">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1070" y="560" as="sourcePoint" />
+            <mxPoint x="860" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-55" value="LinkedBlockingDeque" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="720" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-56" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-57" target="sJO241k8Jj0kGM5grIL3-20">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="926.5" y="456" as="sourcePoint" />
+            <mxPoint x="820" y="360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="860" y="520" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-57" value="BlockingDeque&lt;div&gt;&amp;lt;Interface&amp;gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="625" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-58" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.571;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-55" target="sJO241k8Jj0kGM5grIL3-57">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1151" y="710" as="sourcePoint" />
+            <mxPoint x="930" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sJO241k8Jj0kGM5grIL3-59" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.288;entryY=0.967;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="sJO241k8Jj0kGM5grIL3-55" target="sJO241k8Jj0kGM5grIL3-11">
+          <mxGeometry x="-0.1429" width="160" relative="1" as="geometry">
+            <mxPoint x="380" y="820" as="sourcePoint" />
+            <mxPoint x="588" y="620" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="390" y="740" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
